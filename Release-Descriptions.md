@@ -10,7 +10,7 @@ This release is intended to provide the base functionality necessary to implemen
 * Location denial handling
 
 # Alpha
-This release should contain sufficient feature set and polish for publishing the application to the Google Play Store.
+This release should contain sufficient feature set and polish for publishing the application and maintaining a release life cycle to the Google Play Store.
 
 #### Notable Features
 * No Image handling
