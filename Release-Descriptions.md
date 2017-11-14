@@ -1,7 +1,7 @@
 On this page, we will document what is contained in each release of the application
 
 # Prototype
-This release is intended to provide the base functionality necessary to implement higher-level features on top. 
+This release is intended to provide the base functionality necessary to implement higher-level features on top. At this point, an Android app could most likely be released, and will be subject to team decision.
 
 #### Notable Features
 * Yelp API integration
@@ -10,7 +10,7 @@ This release is intended to provide the base functionality necessary to implemen
 * Location denial handling
 
 # Alpha
-This release should contain sufficient feature set and polish for publishing the application to the Google Play Store
+This release should contain sufficient feature set and polish for publishing the application to the Google Play Store.
 
 #### Notable Features
 * No Image handling
