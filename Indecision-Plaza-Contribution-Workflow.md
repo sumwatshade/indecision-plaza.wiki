@@ -1,6 +1,6 @@
 # Contributing
 ### Development
-All dev efforts within the Indecision Plaza application should now be completed **iff** there is an issue within the [Application Development Project](https://github.com/lshadler/indecision-plaza/projects/1)'s backlog that outlines and tracks the work. The general development workflow will execute as follows:
+All dev efforts within the Indecision Plaza application should now be completed **iff** there is an issue within an [Application Development Project](https://github.com/lshadler/indecision-plaza/projects) backlog that outlines and tracks the work. The general development workflow will execute as follows:
 
 1. Within the _Backlog_ column, feature or bug issues will be created and assigned to the appropriate developer(s) accordingly. 
 2. Once the assignee has begun their work, they are responsible for moving the issue to the _Dev In Progress_ column. 
